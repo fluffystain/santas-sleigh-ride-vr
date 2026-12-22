@@ -1,0 +1,374 @@
+{
+"santa": {
+"t_welcome": {
+"t": "Ho ho ho! Welcome aboard! Buckle up. Actually, we don't have buckles. Hold on to something festive!",
+"d": 6.74
+},
+"t_reins": {
+"t": "Take the reins! Pull the left rein to go left, and the right rein to go right.",
+"d": 4.39
+},
+"t_slow": {
+"t": "Pull both reins back to slow down. Relax them, and off we trot!",
+"d": 4.11
+},
+"t_duck": {
+"t": "When I shout duck, just dip your head a little. No heroics, please. We've only just had the sleigh cleaned.",
+"d": 6.49
+},
+"t_elf": {
+"t": "And if you see an elf, reach out and give them a high five! They live for it.",
+"d": 4.37
+},
+"t_go": {
+"t": "Right then! On Dasher, on Dancer, on whoever's at the back! Let's sleigh this!",
+"d": 5.18
+},
+"sec1": {
+"t": "Welcome to the Enchanted Forest! Mind the trees. They were here first.",
+"d": 4.29
+},
+"sec2": {
+"t": "The Alpine Express! Tuck your scarf in. This bit is quick!",
+"d": 4.14
+},
+"sec3": {
+"t": "The Great Christmas Village! Look at those lights. I dread to think of the electric bill.",
+"d": 4.85
+},
+"sec4": {
+"t": "The Frozen Frontier! Nice and smooth on the ice. Nobody sneeze.",
+"d": 3.98
+},
+"sec5": {
+"t": "Look up! The Northern Lights! And there's my workshop. Home sweet gnome!",
+"d": 4.51
+},
+"l_tree": {
+"t": "Left! Mind that tree!",
+"d": 1.53
+},
+"r_tree": {
+"t": "Right! Mind that tree!",
+"d": 1.39
+},
+"l_boulder": {
+"t": "Boulder ahead! Go left!",
+"d": 1.77
+},
+"r_boulder": {
+"t": "Boulder ahead! Go right!",
+"d": 1.6
+},
+"l_log": {
+"t": "Fallen log! Left, left, left!",
+"d": 2.78
+},
+"r_log": {
+"t": "Fallen log! Right, right, right!",
+"d": 2.29
+},
+"l_snowman": {
+"t": "Cheeky snowman! Go left around him!",
+"d": 2.38
+},
+"r_snowman": {
+"t": "Cheeky snowman! Go right around him!",
+"d": 2.3
+},
+"l_ditch": {
+"t": "Ditch! Swing left!",
+"d": 1.4
+},
+"r_ditch": {
+"t": "Ditch! Swing right!",
+"d": 1.33
+},
+"l_snowbank": {
+"t": "Snowbank! Keep left!",
+"d": 1.79
+},
+"r_snowbank": {
+"t": "Snowbank! Keep right!",
+"d": 1.72
+},
+"l_1": {
+"t": "Left! Your other left!",
+"d": 1.75
+},
+"r_1": {
+"t": "Right! Your other right!",
+"d": 1.47
+},
+"l_2": {
+"t": "Go left! That's not a shortcut!",
+"d": 2.12
+},
+"r_2": {
+"t": "Go right! That's not a shortcut!",
+"d": 2.01
+},
+"duck1": {
+"t": "Duck! And I don't mean the bird!",
+"d": 1.98
+},
+"duck2": {
+"t": "Branch ahead! Heads down!",
+"d": 1.66
+},
+"duck3": {
+"t": "Duck! Mind your antlers!",
+"d": 1.88
+},
+"duck4": {
+"t": "Low branch! Dip your head!",
+"d": 1.83
+},
+"fall1": {
+"t": "Falling branch! Duck!",
+"d": 1.41
+},
+"fall2": {
+"t": "That tree's dropping something! Duck!",
+"d": 2.09
+},
+"ok1": {
+"t": "Ho ho ho! That's what I call sleighing it!",
+"d": 3.11
+},
+"ok2": {
+"t": "Excellent driving! Rudolph would be proud!",
+"d": 2.55
+},
+"ok3": {
+"t": "You're on the nice list. Just about.",
+"d": 2.2
+},
+"ok4": {
+"t": "Smooth as brandy butter!",
+"d": 1.65
+},
+"ok5": {
+"t": "Splendid! I might let you park it as well.",
+"d": 2.7
+},
+"ok6": {
+"t": "Lovely! I barely spilled my cocoa.",
+"d": 2.4
+},
+"ok7": {
+"t": "Who needs ski lessons when you've got eight reindeer?",
+"d": 2.73
+},
+"dk1": {
+"t": "Nicely ducked! Branch manager material.",
+"d": 2.59
+},
+"dk2": {
+"t": "Ooh, that one nearly had my hat!",
+"d": 1.8
+},
+"dk3": {
+"t": "Wonderful ducking! Quack quack!",
+"d": 2.0
+},
+"cr1": {
+"t": "That's coming out of your Christmas bonus!",
+"d": 2.61
+},
+"cr2": {
+"t": "I've got presents to deliver, not a sleigh to repair!",
+"d": 3.1
+},
+"cr3": {
+"t": "Those trees weren't there last Christmas!",
+"d": 2.29
+},
+"cr4": {
+"t": "Remind me to check your elf insurance!",
+"d": 2.36
+},
+"cr5": {
+"t": "Oof! I've got snow in places snow should not go.",
+"d": 3.25
+},
+"cr6": {
+"t": "I've been doing this for centuries, and you're making me nervous!",
+"d": 3.74
+},
+"cr7": {
+"t": "Not to worry! It's only a scratch. And a dent. And a tree.",
+"d": 3.64
+},
+"br1": {
+"t": "Mind the paintwork!",
+"d": 1.31
+},
+"br2": {
+"t": "Ooh, that was close!",
+"d": 1.39
+},
+"dm1": {
+"t": "Bonk! That's why I wear a hat.",
+"d": 2.01
+},
+"dm2": {
+"t": "You've got a bit of tree on you.",
+"d": 1.6
+},
+"hf1": {
+"t": "High five! That elf won't wash that mitten for a week.",
+"d": 3.04
+},
+"hf2": {
+"t": "Marvellous! Elf morale is through the roof!",
+"d": 2.55
+},
+"hf3": {
+"t": "Right on the mitten!",
+"d": 1.04
+},
+"hf5": {
+"t": "Five in a row! You're a high five festive hero!",
+"d": 2.51
+},
+"hm1": {
+"t": "Never mind! He'll be writing about that in his diary.",
+"d": 2.97
+},
+"pr1": {
+"t": "Ooh, a present! I wonder who dropped that.",
+"d": 2.6
+},
+"pr2": {
+"t": "Finders keepers! That's basically the whole job.",
+"d": 2.77
+},
+"bk1": {
+"t": "Lost your nerve? Gently does it.",
+"d": 2.14
+},
+"id1": {
+"t": "Eight reindeer, and not one of them knows the Highway Code!",
+"d": 3.25
+},
+"id2": {
+"t": "What do you call an elf who sings? A wrapper!",
+"d": 2.56
+},
+"id3": {
+"t": "Would you look at that view! Worth every freezing mile.",
+"d": 3.14
+},
+"id4": {
+"t": "What do snowmen eat for breakfast? Snowflakes!",
+"d": 3.19
+},
+"id5": {
+"t": "Mrs Claus says I should cut down on mince pies. I said, after this one.",
+"d": 4.58
+},
+"id6": {
+"t": "Listen to those bells. I never get tired of them. The reindeer do.",
+"d": 3.98
+},
+"id7": {
+"t": "Why is it so cold at Christmas? Because it's in Decembrrr!",
+"d": 3.42
+},
+"id8": {
+"t": "If anyone asks, we were doing twenty.",
+"d": 2.96
+},
+"id9": {
+"t": "I know when you are sleeping. It's mostly a scheduling thing.",
+"d": 3.13
+},
+"id10": {
+"t": "What goes oh oh oh? Me, walking backwards!",
+"d": 4.14
+},
+"cp": {
+"t": "Checkpoint! The elves have saved your place.",
+"d": 2.85
+},
+"over": {
+"t": "Well, that's the sleigh in for repairs! Shall we carry on from the checkpoint?",
+"d": 4.1
+},
+"hard": {
+"t": "Elf destruct! Ho ho ho! Back to the start we go!",
+"d": 4.39
+},
+"last": {
+"t": "Last life! No pressure. It's only Christmas.",
+"d": 3.23
+},
+"fin": {
+"t": "We made it! Ho ho ho! Merry Christmas, everyone!",
+"d": 3.67
+},
+"gold": {
+"t": "Gold! You're my new favourite designated driver!",
+"d": 2.89
+},
+"silver": {
+"t": "Silver! Very shiny. Very respectable.",
+"d": 2.66
+},
+"bronze": {
+"t": "Bronze! And nobody fell out. Well done!",
+"d": 2.76
+},
+"laugh": {
+"t": "Ho ho ho!",
+"d": 1.27
+},
+"laugh2": {
+"t": "Ho ho ho ho ho!",
+"d": 1.97
+}
+},
+"elf": {
+"e1": {
+"t": "Yay!",
+"d": 0.49
+},
+"e2": {
+"t": "Woo hoo!",
+"d": 0.6
+},
+"e3": {
+"t": "High five!",
+"d": 0.89
+},
+"e4": {
+"t": "Merry Christmas!",
+"d": 1.0
+},
+"e5": {
+"t": "Up here! Up here!",
+"d": 1.25
+},
+"e6": {
+"t": "You're the best!",
+"d": 0.88
+},
+"e7": {
+"t": "Again! Again!",
+"d": 0.93
+},
+"e8": {
+"t": "Go, go, go!",
+"d": 1.29
+},
+"e9": {
+"t": "Oh, bother!",
+"d": 0.95
+},
+"e10": {
+"t": "Hooray!",
+"d": 0.64
+}
+}
+}

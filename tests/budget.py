@@ -1,0 +1,5 @@
+from lib import *
+with sync_playwright() as p:
+    b=browser(p); pg=b.new_page(viewport={'width':1280,'height':720}); pg.goto(f'http://127.0.0.1:{serve(ROOT+"/site")}/index.html?manual&test'); pg.wait_for_function('window.app&&app.mode==="menu"',timeout=120000)
+    print(pg.evaluate('''()=>{const o=[];const t=g=>(g.index?g.index.count:g.attributes.position.count)/3|0;for(const n of ['shop','cabA','cabB','church','lamp','arch','stall','gifts','cane','rockA','rockB','fence','pylon','flagR','flagB']);
+     app.set.difficulty='easy';const res=[];const rep=(s)=>{app.play();app.sim.s=s;app.sim.v=10;for(const e of app.sim.ev)if(e.s<s){e.st=3;e.endT=-9}app.terrainAll=true;app.village.lastS=-99;app.forest.last=-99;for(let i=0;i<5;i++)app.tick(.03);const m=new Map();app.scene.traverseVisible(o=>{if(!o.isMesh||!o.geometry)return;const c=(o.isInstancedMesh?o.count:1)*t(o.geometry);const k=(o.material.name||o.material.type)+'|'+t(o.geometry)+'x'+(o.isInstancedMesh?o.count:1)+(o.castShadow?' S':'');m.set(k,(m.get(k)||0)+c)});return [...m].sort((a,b)=>b[1]-a[1]).slice(0,22).map(a=>a.join(' = ')).join('\\n')};return rep(2850)+'\\n-----\\n'+rep(760)}'''))

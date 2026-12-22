@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Santa’s Sleigh Ride: Elf & Safety Gone Mad!</title>
+<meta name="claude:search" content="A Christmas virtual reality sleigh ride game for Meta Quest 3, phones and desktops. Steer eight reindeer beside Santa Claus, dodge obstacles, duck branches and high-five elves through forests, mountains, a village and the Northern Lights. 3D, snowy, funny, family friendly.">
+<meta name="description" content="Ride beside Santa behind eight reindeer. A WebXR Christmas adventure for Meta Quest 3, desktop and phone.">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="theme-color" content="#5a0c14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 22C7 9 16 4 27 10c-5 1-5 5-4 12z' fill='%23b3141c'/%3E%3Crect x='3' y='20' width='23' height='7' rx='3.5' fill='%23fff'/%3E%3Ccircle cx='27' cy='11' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="stage">
+  <div id="hud" hidden><div><strong id="score">0</strong><span id="lives"></span></div><div class="track"><i id="prog"></i></div></div>
+  <p id="sub" role="status" aria-live="polite" hidden></p>
+  <div id="touch" hidden>
+    <button type="button" id="t-pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    <button type="button" id="t-l">High-five<br>left</button><button type="button" id="t-slow">Slow</button><button type="button" id="t-duck">DUCK</button><button type="button" id="t-r">High-five<br>right</button>
+  </div>
+  <main id="menu" hidden></main>
+</div>
+<div id="load"><h1>Santa’s Sleigh Ride</h1><p>Harnessing the reindeer…</p><div class="track"><i id="bar"></i></div></div>
+<noscript>This game needs JavaScript.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/site/vendor/three/three.module.js","three/addons/":"/site/vendor/three/addons/"}}</script><base href="/site/"><body style="margin:0"><script type="module">
+import * as T from 'three';import {loadTextures,makeMaterials,U} from '/site/src/materials.js';import {Sky} from '/site/src/sky.js';import {Terrain,Forest} from '/site/src/world.js';import {place,roadH,roadY,ground} from '/site/src/route.js';
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(1280,720);document.body.append(r.domElement);r.toneMapping=T.ACESFilmicToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap;
+await loadTextures();makeMaterials();const s=new T.Scene(),sky=new Sky(s);await sky.load();const t=new Terrain(s),f=new Forest(s,r);
+const c=new T.PerspectiveCamera(75,1280/720,.05,4000);window.shot=(d,u,h,yaw=0,pitch=-.05)=>{const p=place(d,u);c.position.set(p.x,roadY(d)+h,p.z);c.rotation.set(pitch,-p.h+yaw,0,'YXZ');for(let i=0;i<14;i++)t.update(d);sky.update(d,c.position,roadY(d));const q=place(d+12,0);sky.shadowAt(q.x,roadY(d+12),q.z);f.update(d,c.position,1,1);r.render(s,c);return r.info.render.triangles+' tris '+r.info.render.calls+' calls'};window.ready=1;
+</script>
